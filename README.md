@@ -88,6 +88,7 @@ Reference result images are included in this folder:
 - Connection timeouts: ensure your IP is allowed in Atlas and that the SRV connection string is reachable.
 - Large payloads: both endpoints fetch many documents from `sample_airbnb.listingAndReviews`. You can limit the result set in code if needed.
 - Dependencies: if `locust` command is not found, ensure the virtual environment is active and requirements installed.
+- To kill the process when you get the address already in, use error: lsof -i :8000          
 
 
 ## Notes
